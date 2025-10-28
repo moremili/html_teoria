@@ -1,25 +1,91 @@
- <DOCTYPE htmll>
-<html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" contet="width=, initial-scale=1.0">
-        <title>moremilii</title>
-        <link rel="stylesheet" href="style.css">
-    </head>
-    <body>
-    <h1>heading level1</h1>
-    <h2>heading level1</h2>
-     <h3>heading level1</h3>
-     <h4>heading level1</h4>
-     <h5>heading level1</h5>
-     <h6>heading level1</h6>
-     <p>texto</p>
-<a href="https.//.">google.com.ar</a>
-<a href="http//..."target="-blank">google</a>
-<img src="" alt="imagen de tini"/>
-<h2 class="clase"></h2>
-<<h3 class="clase"></h3>
-<h4 class="clase"></h4>
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recetario de Cocina - Grupo 3</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
 
-/body>
-    </html>
+    <!-- HEADER -->
+    <header>
+        <nav>
+            <ul class="menu">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#recetas">Recetas</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- ENCABEZADOS -->
+    <section id="inicio">
+        <h1>Recetario de Cocina</h1>
+        <h2>Sabores caseros para todos los días</h2>
+        <h3>Seleccioná una receta y aprendé paso a paso</h3>
+    </section>
+
+    <!-- IMÁGENES Y DESCRIPCIONES -->
+    <section id="recetas" class="contenedor-recetas">
+        <div class="receta">
+            <img src="imagenes/pasta.jpg.jpg" alt="Plato de pasta casera">
+            <p>Deliciosa pasta casera con salsa de tomate y albahaca.</p>
+        </div>
+        <div class="receta">
+            <img src="imagenes/tarta.jpg.avif" alt="Tarta de verduras con brócoli">
+            <p>Tarta de verduras con masa casera, brócoli y queso fundido.</p>
+        </div>
+        <div class="receta">
+            <img src="imagenes/postre.jpg.jpg" alt="Postre de chocolate">
+            <p>Postre cremoso de chocolate decorado con virutas dulces.</p>
+        </div>
+    </section>
+
+    <!-- TABLAS -->
+    <section class="tablas">
+        <h2>Tabla de Recetas</h2>
+        <table>
+            <tr>
+                <th>Nombre</th>
+                <th>Tiempo</th>
+                <th>Dificultad</th>
+            </tr>
+            <tr><td>Pasta Casera</td><td>30 min</td><td>Media</td></tr>
+            <tr><td>Tarta de Verduras</td><td>40 min</td><td>Baja</td></tr>
+            <tr><td>Postre de Chocolate</td><td>20 min</td><td>Media</td></tr>
+        </table>
+
+        <h2>Tabla de Ingredientes</h2>
+        <table>
+            <tr>
+                <th>Ingrediente</th>
+                <th>Cantidad</th>
+                <th>Usos</th>
+            </tr>
+            <tr><td>Harina</td><td>500 g</td><td>Pasta, tarta</td></tr>
+            <tr><td>Huevos</td><td>3 unidades</td><td>Pasta, postre</td></tr>
+            <tr><td>Chocolate</td><td>200 g</td><td>Postre</td></tr>
+        </table>
+    </section>
+
+    <!-- MAPA (ROSARIO, SANTA FE) -->
+    <section id="contacto" class="mapa">
+        <h2>Encontranos</h2>
+        <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3346.329299915827!2d-60.6404!3d-32.9442!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95b7ab0f4edbcdcd%3A0x3a14a7074ef58ee!2sRosario%2C%20Santa%20Fe!5e0!3m2!1ses!2sar!4v1700000000000"
+            width="400"
+            height="300"
+            style="border:0;"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; 2025 Recetario de Cocina - Grupo 3 | Diseñado en clase</p>
+    </footer>
+
+</body>
+</html>
